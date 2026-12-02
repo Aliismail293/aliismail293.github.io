@@ -343,6 +343,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
   .arr svg{width:14px;height:14px}
   .prev{left:8px}.next{right:8px}
 }
+
+/* research section */
+.build.research .build-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.shot.paper{max-width:min(100%,calc((100svh - 200px) * .707));margin-inline:auto}
+.shot.paper .frame{max-width:100%}
+.shot.paper .arr{background:rgba(12,16,30,.5);border-color:rgba(255,255,255,.7);opacity:.7}
+.shot.paper .screen{aspect-ratio:1000/1415;background:#fff}
+.shot.paper .screen img{object-fit:contain;object-position:center}
+.shot.paper .dots button{background:rgba(12,16,30,.22)}
+.shot.paper .dots button[aria-current="true"]{background:var(--accent)}
+.ptitle{font-style:italic;font-size:1.02rem;margin:0 0 6px;color:var(--ink)}
+.byline{font-size:.84rem;color:var(--ink-soft);margin:0 0 14px}
+.outcomes{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin:0 0 18px;font-size:.8rem}
+.outcomes .oh{font-weight:700;text-align:center;color:var(--ink-soft);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.outcomes .or{font-weight:600;color:var(--ink-soft);align-self:center;padding-right:6px;max-width:11em}
+.outcomes .oc{border:1px solid var(--line);border-radius:10px;padding:9px 10px;text-align:center;font-weight:600}
+.outcomes .oc.lucky{border-color:var(--pop);background:var(--pop);color:var(--on-pop)}
+.cite{font-size:.78rem;color:var(--ink-soft);margin:12px 0 0;line-height:1.45}
+.note{font-size:.88rem;margin:0 0 16px;padding:10px 12px;border-left:3px solid var(--pop);background:color-mix(in srgb,var(--pop) 8%,transparent)}
+@media (max-width:900px){.build.research .build-grid{grid-template-columns:1fr}}
 </style>
 <style>body{margin:0}img{max-width:100%}</style>
 </head>
@@ -352,6 +372,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
   <div class="wrap">
     <a class="mark" href="#top">Ali Ismail <span>· Portfolio</span></a>
     <nav class="nav" aria-label="Sections">
+      <a href="#research">Research</a>
       <a href="#builds">Builds</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
@@ -365,19 +386,102 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
     <div class="wrap">
       <div>
         <h1>Personal <span class="hl">Portfolio</span></h1>
-        <p class="who"><span class="name">Ali Ismail</span><span class="role">AI tools, agents and games</span></p>
-        <p class="intro">Everything I've built, with screenshots and the story behind each one. Second-year at the University of Toronto, previously an AI Engineering Intern at TELUS Health.</p>
+        <p class="who"><span class="name">Ali Ismail</span><span class="role">AI agents, evaluation and research</span></p>
+        <p class="intro">My research and everything I've built, with screenshots and the story behind each one. Second-year at the University of Toronto, previously an AI Engineering Intern at TELUS Health.</p>
         <span class="open">Open to Summer 2027 internships</span>
       </div>
       <nav class="index" id="builds" aria-label="Build index">
-        <h2>4 builds</h2>
+        <h2>1 paper · 4 builds</h2>
         <ol>
+          <li><a href="#research"><span class="t">Lucky Passes</span><span class="k">Research paper on testing RAG</span><span class="pill done">Preprint</span></a></li>
           <li><a href="#waypoint"><span class="t">Waypoint</span><span class="k">AI degree planner on Google Cloud</span><span class="pill live">Live</span></a></li>
           <li><a href="#ragaudit"><span class="t">ragaudit</span><span class="k">Test kit for document-answering AI</span><span class="pill shipped">On PyPI</span></a></li>
           <li><a href="#whos-real"><span class="t">Who's Real?</span><span class="k">Roblox social-deduction game</span><span class="pill dev">In dev</span></a></li>
-          <li><a href="#agro-quant"><span class="t">Agro-Quant</span><span class="k">Stock signal engine, Python + Rust</span><span class="pill shipped">Built</span></a></li>
+          <li><a href="#agro-quant"><span class="t">Agro-Quant</span><span class="k">Stock-signal engine in Python + Rust</span><span class="pill shipped">Built</span></a></li>
         </ol>
       </nav>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="build flip research" id="research">
+    <div class="wrap wide build-grid">
+      <figure class="shot paper">
+        <div class="frame">
+          <div class="chrome"><i></i><i></i><i></i><span>Preprint · page 1 of 12</span></div>
+          <div class="car" tabindex="0" aria-roledescription="carousel" aria-label="All 12 pages of the Lucky Passes preprint; swipe or use the arrows" data-interval="off">
+            <div class="track">
+              <div class="slide" data-url="Preprint · page 1 of 12" data-cap="Page 1: title, abstract and the four outcomes">
+                <div class="screen"><img src="research/lucky-passes-p01.png" alt="Lucky Passes preprint, page 1 of 12"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 2 of 12" data-cap="Page 2: related work and how the study was run">
+                <div class="screen"><img src="research/lucky-passes-p02.png" alt="Lucky Passes preprint, page 2 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 3 of 12" data-cap="Page 3: results, lucky passes are rare">
+                <div class="screen"><img src="research/lucky-passes-p03.png" alt="Lucky Passes preprint, page 3 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 4 of 12" data-cap="Page 4: charts for partial evidence and the calendar">
+                <div class="screen"><img src="research/lucky-passes-p04.png" alt="Lucky Passes preprint, page 4 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 5 of 12" data-cap="Page 5: the four-step check, limits and conclusion">
+                <div class="screen"><img src="research/lucky-passes-p05.png" alt="Lucky Passes preprint, page 5 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 6 of 12" data-cap="Page 6: references">
+                <div class="screen"><img src="research/lucky-passes-p06.png" alt="Lucky Passes preprint, page 6 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 7 of 12" data-cap="Page 7: references">
+                <div class="screen"><img src="research/lucky-passes-p07.png" alt="Lucky Passes preprint, page 7 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 8 of 12" data-cap="Page 8: appendix, set-up details">
+                <div class="screen"><img src="research/lucky-passes-p08.png" alt="Lucky Passes preprint, page 8 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 9 of 12" data-cap="Page 9: appendix, full results tables">
+                <div class="screen"><img src="research/lucky-passes-p09.png" alt="Lucky Passes preprint, page 9 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 10 of 12" data-cap="Page 10: appendix, statistical tests">
+                <div class="screen"><img src="research/lucky-passes-p10.png" alt="Lucky Passes preprint, page 10 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 11 of 12" data-cap="Page 11: appendix, judges">
+                <div class="screen"><img src="research/lucky-passes-p11.png" alt="Lucky Passes preprint, page 11 of 12" loading="lazy"></div>
+              </div>
+              <div class="slide" data-url="Preprint · page 12 of 12" data-cap="Page 12: judge accuracy and prompts">
+                <div class="screen"><img src="research/lucky-passes-p12.png" alt="Lucky Passes preprint, page 12 of 12" loading="lazy"></div>
+              </div>
+            </div>
+            <button class="arr prev" type="button" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="arr next" type="button" aria-label="Next page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+            <div class="dots"></div>
+          </div>
+        </div>
+        <figcaption><span><span class="count">1 / 12</span><span class="cap">Page 1: title, abstract and the four outcomes</span></span><span class="ph"></span></figcaption>
+      </figure>
+      <div class="info">
+        <p class="eyebrow">Research · Preprint · Dec 2026</p>
+        <h2>Lucky Passes</h2>
+        <p class="ptitle">Lucky Passes in Small Local RAG Are Rare, and Test Sets Inflate Them</p>
+        <p class="byline"><strong>Ali Ismail</strong> (sole author) · Preprint on Zenodo, December 2026 (v2) · not peer-reviewed</p>
+        <p class="lede">When an AI that searches documents (RAG) gets an answer right, did it actually use what it found? I measured how often answers are right even though the search missed the evidence. I call these “lucky passes”.</p>
+        <div class="outcomes" role="table" aria-label="Every answer lands in one of four boxes">
+          <span role="columnheader"></span><span class="oh" role="columnheader">Answer right</span><span class="oh" role="columnheader">Answer wrong</span>
+          <span class="or" role="rowheader">Search found the evidence</span><span class="oc" role="cell">True pass</span><span class="oc" role="cell">Grounding failure</span>
+          <span class="or" role="rowheader">Search missed it</span><span class="oc lucky" role="cell">Lucky pass</span><span class="oc" role="cell">Miss</span>
+        </div>
+        <ul class="points">
+          <li>Tested 3 small local models, 3 search methods and 4 datasets, 150 questions each, including an invented control set no model had seen.</li>
+          <li>Lucky passes are rare on public benchmarks: at most 1.3% per setting on HotpotQA and Natural Questions.</li>
+          <li>Partial evidence is often enough: up to 44.6% of answers were right with one of two key paragraphs missing.</li>
+          <li>On real course data, most apparent lucky passes (12.7–15.4%) came from test-set flaws, and a 4-step check separates them.</li>
+          <li>Caught a too-lenient AI grader and rebuilt grading; a fresh rerun matched all 444 records.</li>
+        </ul>
+        <dl class="spec"><dt>Origin</dt><dd>ragaudit's first finding: 9 of 13 correct answers were lucky</dd><dt>Setup</dt><dd>3 models × 3 retrievers × 4 datasets, run locally with Ollama</dd><dt>Status</dt><dd>Preprint (not peer-reviewed)</dd></dl>
+        <div class="links">
+          <a class="btn solid" href="https://doi.org/10.5281/zenodo.24738025" target="_blank" rel="noopener">Paper (DOI) ↗</a>
+          <a class="btn" href="research/lucky-passes.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          <a class="btn" href="https://github.com/Aliismail293/lucky-passes" target="_blank" rel="noopener">Code + data ↗</a>
+          <button class="btn" type="button" id="copy-cite">Copy citation</button>
+        </div>
+        <p class="cite" id="cite-text">Ali Ismail. 2026. Lucky Passes in Small Local RAG Are Rare, and Test Sets Inflate Them. Preprint, Zenodo. https://doi.org/10.5281/zenodo.24738025</p>
+      </div>
     </div>
   </section>
 
@@ -443,16 +547,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
         <figcaption><span><span class="count">1 / 15</span><span class="cap">The maze</span></span><span class="ph"></span></figcaption>
       </figure>
       <div class="info">
-        <p class="eyebrow">Agentic AI on Google Cloud · Live · V3 · Nov 2026</p>
+        <p class="eyebrow">AI on Google Cloud · Live · Nov 2026</p>
         <h2>Waypoint</h2>
-        <p class="lede">A U of T degree-planning assistant that answers from checked calendar data, maps prerequisite paths and critiques your term plan. Built like a small forward-deployed engagement: messy sources, agents, evals and deployment, then rebuilt from what testing it as a student uncovered.</p>
+        <p class="lede">An AI assistant that helps U of T students plan their degrees. It answers course questions, maps prerequisites and checks your term-by-term plan.</p>
         <ul class="points">
-          <li>Planning sped up from 46.9 s to 3.2 s (P95, 10 live questions) and from $0.68 to $0.005 for all 10: plans are built and checked in code, then Gemini Flash-Lite streams a short explanation</li>
-          <li>Facts come from parsed calendar data and code, RAG only for policy text: 99.4% on a 167-question fact eval and 90% on 10 locked held-out policy questions</li>
-          <li>Every release passes a live smoke test before taking traffic; the V3 candidate failed it 4 times and caught 2 real bugs</li>
-          <li>Streaming answers with Pip, a course map with prerequisite paths, a planner with a critic, programs and enrolment checks; Google ADK agents, 3 MCP integrations, OpenTelemetry tracing</li>
+          <li>Built a multi-agent Gemini assistant on Google Cloud Run, with answers that stream in live.</li>
+          <li>Got 99.4% right on 167 course questions by pulling facts from parsed data instead of the AI model, and 90% on 10 held-out policy questions.</li>
+          <li>Cut planning time from 46.9 s to 3.2 s, and the cost of 10 plans from $0.68 to $0.005, by building plans in code instead of with the AI.</li>
+          <li>Every code change must pass accuracy, speed and safety tests, and every release a live test that caught 2 bugs before release.</li>
+          <li>Added an interactive prerequisite map and an AI plan critic, backed by 375 automated tests.</li>
         </ul>
-        <dl class="spec"><dt>Stack</dt><dd>ADK · Gemini (Vertex AI) · Cloud Run · BigQuery · pgvector</dd><dt>Data</dt><dd>UTM Mathematical Sciences live · campus-wide access pending</dd><dt>Status</dt><dd>Live at waypoint-courses.web.app · V3 · Google sign-in required</dd></dl>
+        <dl class="spec"><dt>Stack</dt><dd>Gemini · Google ADK · Cloud Run · BigQuery · pgvector</dd><dt>Data</dt><dd>UTM math courses for now; other campuses pending access</dd><dt>Status</dt><dd>Live · Google sign-in required</dd></dl>
         <div class="links">
           <a class="btn solid" href="https://waypoint-courses.web.app" target="_blank" rel="noopener">Try it live ↗</a>
           <a class="btn" href="https://github.com/Aliismail293/waypoint" target="_blank" rel="noopener">Code ↗</a>
@@ -533,16 +638,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
         <figcaption><span><span class="count">1 / 14</span><span class="cap">Meet Bot</span></span><span class="ph"></span></figcaption>
       </figure>
       <div class="info">
-        <p class="eyebrow">AI tooling · On PyPI · v0.4 · Nov 2026</p>
+        <p class="eyebrow">Open-source tool · On PyPI · Nov 2026</p>
         <h2>ragaudit</h2>
-        <p class="lede">A test kit for AI assistants that answer from documents. It writes its own quiz, grades every answer, tunes the assistant's settings on practice questions and scores it once on a locked exam. Now it's one install and a setup page in the browser.</p>
+        <p class="lede">A Python tool that checks whether a RAG app's answers actually come from its own documents, not from the AI's memory.</p>
         <ul class="points">
-          <li>First finding: an assistant scored 100% on answers but found the right page only 30.8% of the time; 9 of 13 passes were lucky guesses from model memory</li>
-          <li>Writes reworded test questions, checked by a second model and split by chunk into practice questions and a locked exam</li>
-          <li>One-command improve loop: on the demo docs with local models, the locked exam went from 3/5 to 5/5 (a small, 5-question exam)</li>
-          <li>Browser setup wizard, run history with fair before/after comparisons, 415 automated tests</li>
+          <li>Showed a demo app scoring 100% correct was only finding the right document 30.8% of the time.</li>
+          <li>Writes its own test questions, double-checked by a second AI, and keeps a locked exam that tuning never sees.</li>
+          <li>Improve loop tunes the app's settings on practice questions, then scores once on the locked exam: 3/5 to 5/5 on a small demo.</li>
+          <li>One install, a setup page in the browser and run history, backed by 415 automated tests.</li>
         </ul>
-        <dl class="spec"><dt>Install</dt><dd>pip install ragaudit-cli</dd><dt>Stack</dt><dd>Python · Typer · SQLite · Ollama</dd><dt>Role</dt><dd>Solo build</dd></dl>
+        <p class="note">This finding became a research paper: <a href="#research">Lucky Passes</a> · <a href="https://doi.org/10.5281/zenodo.24738025" target="_blank" rel="noopener">read the preprint ↗</a></p>
+        <dl class="spec"><dt>Install</dt><dd>pip install ragaudit-cli</dd><dt>Stack</dt><dd>Python · Ollama · SQLite</dd><dt>Role</dt><dd>Solo build</dd></dl>
         <div class="links">
           <a class="btn solid" href="https://aliismail293.github.io/rag-tester/" target="_blank" rel="noopener">Docs ↗</a>
           <a class="btn" href="https://pypi.org/project/ragaudit-cli/" target="_blank" rel="noopener">PyPI ↗</a>
@@ -619,11 +725,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
       <div class="info">
         <p class="eyebrow">Roblox game · Launching Dec 2026</p>
         <h2>Who's Real?</h2>
-        <p class="lede">A social-deduction game for Roblox. Keep the Doomsday Clock up by spotting anomalies, while a secret Variant copies a crewmate. Find the fake's one tiny mistake and vote it into the portal.</p>
+        <p class="lede">A multiplayer Roblox game. Players spot anomalies to keep a clock running, while one of them is secretly a fake copying a crewmate. Find its one mistake and vote it out.</p>
         <ul class="points">
-          <li>Server owns every secret: no client is ever told who's real</li>
-          <li>12 Luau services on a round state machine, with 31 unit tests on pure rule logic</li>
-          <li>Built by driving Roblox Studio and Blender from Claude Code over MCP</li>
+          <li>Built the server to hold every secret, so no player's device is ever told who is real.</li>
+          <li>Runs on 12 game services and a round-by-round state machine, with 31 unit tests on the rules.</li>
+          <li>Built by controlling Roblox Studio and Blender from Claude Code over MCP.</li>
         </ul>
         <dl class="spec"><dt>Stack</dt><dd>Luau · Rojo · ProfileStore</dd><dt>Status</dt><dd>Core game built · multiplayer testing next</dd></dl>
         <div class="links"><a class="btn" href="https://github.com/Aliismail293" target="_blank" rel="noopener">Dev log ↗</a></div>
@@ -687,13 +793,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
         <figcaption><span><span class="count">1 / 9</span><span class="cap">Meet AGRO</span></span><span class="ph"></span></figcaption>
       </figure>
       <div class="info">
-        <p class="eyebrow">Quant tooling · Python + Rust</p>
+        <p class="eyebrow">Stock signals · Python + Rust</p>
         <h2>Agro-Quant</h2>
-        <p class="lede">A signal engine for one agricultural stock, Adecoagro (AGRO). It reads the dollar, sugar prices and world news, then makes a logged buy, sell, hold or freeze call with the numbers behind it.</p>
+        <p class="lede">A stock-signal engine for one farm stock, Adecoagro (AGRO). It turns exchange rates, sugar prices, weather and news into logged buy, sell, hold or freeze calls.</p>
         <ul class="points">
-          <li>Rust core (PyO3) computes rolling stats; an ARIMA model forecasts the exchange rate</li>
-          <li>News risk acts as a veto before any price signal</li>
-          <li>Backtester replays two years of prices, rainfall and correlations</li>
+          <li>Wrote the number-crunching core in Rust (PyO3) and forecast USD/BRL with an ARIMA model in Python.</li>
+          <li>Added a news-risk check that freezes trading when risk is high, tested by replaying 2 years of data.</li>
+          <li>Pulls live data from Yahoo Finance, GDELT world news and Open-Meteo weather APIs.</li>
         </ul>
         <dl class="spec"><dt>Stack</dt><dd>Python · Rust (PyO3) · statsmodels</dd><dt>Data</dt><dd>Yahoo Finance · GDELT · Open-Meteo</dd></dl>
         <div class="links"><a class="btn solid" href="https://github.com/Aliismail293/Agro-Quant" target="_blank" rel="noopener">Code ↗</a></div>
@@ -776,7 +882,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
       var s=slides[i];url.textContent=s.dataset.url;cap.textContent=s.dataset.cap;cnt.textContent=(i+1)+' / '+n;if(s.dataset.style){file.textContent='Style: '+s.dataset.style;file.className='ph style'}else{file.textContent=s.dataset.file?('placeholder → '+s.dataset.file):'';file.className='ph'}
     }
     function stop(){if(t){clearInterval(t);t=null}}
-    function start(){stop();if(reduce||hover||!visible||document.hidden)return;t=setInterval(function(){go(i+1)},+(car.dataset.interval||4500))}
+    function start(){stop();if(car.dataset.interval==='off'||reduce||hover||!visible||document.hidden)return;t=setInterval(function(){go(i+1)},+(car.dataset.interval||4500))}
     car.querySelector('.prev').addEventListener('click',function(){go(i-1);start()});
     car.querySelector('.next').addEventListener('click',function(){go(i+1);start()});
     car.addEventListener('mouseenter',function(){hover=true;stop()});
@@ -837,5 +943,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;p
 })();
 </script>
 
+<script>
+(function(){var b=document.getElementById('copy-cite'),t=document.getElementById('cite-text');if(!b||!t)return;
+function sel(){var r=document.createRange();r.selectNodeContents(t);var w=window.getSelection();w.removeAllRanges();w.addRange(r);b.textContent='Press Cmd+C'}
+b.addEventListener('click',function(){var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy citation'},1600)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.textContent).then(done,sel)}else{sel()}})})();
+</script>
 </body>
 </html>
